@@ -1,0 +1,7 @@
+/* Extra plain CSS (Tailwind rebuild ki zaroorat nahi). Yahin naye styles daalo. */
+.gridcards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.quickgrid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.stack{display:grid;gap:.75rem}
+.rowitem{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1rem;padding:1rem}
+.rowmain{flex:1 1 320px;min-width:0}
+.filters{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:1rem 0 .5rem}
