@@ -1,0 +1,60 @@
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-saffron focus:text-navy focus:px-4 focus:py-2">मुख्य सामग्री पर जाएँ</a>
+<div class="bg-saffron text-navy text-sm">
+  <div class="container-x py-1.5 flex items-center gap-2">
+    <strong class="shrink-0">महत्वपूर्ण भर्ती अपडेट:</strong>
+    <a class="truncate hover:underline" href="{{ANN_URL}}">{{ANN_TITLE}}</a>
+  </div>
+</div>
+<header class="bg-navy text-white sticky top-0 z-40 shadow-md">
+  <div class="container-x flex items-center justify-between h-16">
+    <a href="/" class="flex items-center gap-2" aria-label="BHARTI मुखपृष्ठ">
+      <img src="/assets/icons/favicon-32.png" alt="" width="32" height="32" class="rounded">
+      <span class="leading-tight"><span class="block text-xl font-bold tracking-wide">BHARTI <span class="text-saffron">भर्ती</span></span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1" aria-label="मुख्य मेनू">
+      <a class="nav-link"{{cur:/}} href="/">होम</a>
+      <a class="nav-link"{{cur:/latest-jobs.html}} href="/latest-jobs.html">नवीनतम नौकरियां</a>
+      <a class="nav-link"{{cur:/results.html}} href="/results.html">परिणाम</a>
+      <a class="nav-link"{{cur:/admit-card.html}} href="/admit-card.html">एडमिट कार्ड</a>
+      <a class="nav-link"{{cur:/answer-key.html}} href="/answer-key.html">आंसर की</a>
+      <a class="nav-link"{{cur:/syllabus.html}} href="/syllabus.html">सिलेबस</a>
+      <div class="relative" id="more-wrap">
+        <button type="button" class="nav-link inline-flex items-center gap-1" id="more-btn" aria-expanded="false" aria-controls="more-menu">और देखें {{icon:chevron-down}}</button>
+        <div id="more-menu" class="hidden absolute right-0 mt-2 w-60 card text-ink p-2">
+          <a class="block rounded px-3 py-2 hover:bg-slate-100" href="/admission.html">प्रवेश एवं एडमिशन</a>
+          <a class="block rounded px-3 py-2 hover:bg-slate-100" href="/university.html">विश्वविद्यालय अपडेट</a>
+          <a class="block rounded px-3 py-2 hover:bg-slate-100" href="/scholarships.html">छात्रवृत्ति</a>
+          <a class="block rounded px-3 py-2 hover:bg-slate-100" href="/state-jobs.html">राज्य सरकारी नौकरियां</a>
+          <a class="block rounded px-3 py-2 hover:bg-slate-100" href="/central-jobs.html">केंद्र सरकारी नौकरियां</a>
+          <a class="block rounded px-3 py-2 hover:bg-slate-100" href="/sitemap.html">सभी पेज और श्रेणियां</a>
+        </div>
+      </div>
+    </nav>
+    <div class="flex items-center gap-1">
+      <button type="button" id="search-open" class="p-2 rounded-md hover:bg-white/10" aria-label="खोज खोलें" aria-controls="search-panel" aria-expanded="false">{{icon:search}}</button>
+      <button type="button" id="menu-open" class="p-2 rounded-md hover:bg-white/10 lg:hidden" aria-label="मेनू खोलें" aria-controls="mobile-menu" aria-expanded="false">{{icon:menu}}</button>
+    </div>
+  </div>
+  <div id="search-panel" class="hidden bg-white text-ink border-t border-slate-200">
+    <form class="container-x py-3 flex gap-2" action="/search.html" method="get" role="search">
+      <label for="header-q" class="sr-only">खोजें</label>
+      <input id="header-q" name="q" type="search" autocomplete="off" class="field" placeholder="नौकरी, विभाग या परीक्षा खोजें...">
+      <button class="btn btn-primary shrink-0" type="submit">खोजें</button>
+    </form>
+  </div>
+  <nav id="mobile-menu" class="hidden lg:hidden bg-navy border-t border-white/10" aria-label="मोबाइल मेनू">
+    <div class="container-x py-3 grid gap-1">
+      <a class="nav-link"{{cur:/}} href="/">होम</a>
+      <a class="nav-link"{{cur:/latest-jobs.html}} href="/latest-jobs.html">नवीनतम नौकरियां</a>
+      <a class="nav-link"{{cur:/results.html}} href="/results.html">परिणाम</a>
+      <a class="nav-link"{{cur:/admit-card.html}} href="/admit-card.html">एडमिट कार्ड</a>
+      <a class="nav-link"{{cur:/answer-key.html}} href="/answer-key.html">आंसर की</a>
+      <a class="nav-link"{{cur:/syllabus.html}} href="/syllabus.html">सिलेबस</a>
+      <a class="nav-link"{{cur:/admission.html}} href="/admission.html">प्रवेश एवं एडमिशन</a>
+      <a class="nav-link"{{cur:/university.html}} href="/university.html">विश्वविद्यालय अपडेट</a>
+      <a class="nav-link"{{cur:/scholarships.html}} href="/scholarships.html">छात्रवृत्ति</a>
+      <a class="nav-link"{{cur:/state-jobs.html}} href="/state-jobs.html">राज्य सरकारी नौकरियां</a>
+      <a class="nav-link"{{cur:/central-jobs.html}} href="/central-jobs.html">केंद्र सरकारी नौकरियां</a>
+    </div>
+  </nav>
+</header>
