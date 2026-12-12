@@ -1,20 +1,20 @@
 [
   {
     "id": "ann-001",
-    "title": "वेबसाइट का डेमो संस्करण – वास्तविक भर्ती सूचना जल्द जोड़ी जाएगी",
-    "url": "/about-us.html",
-    "date": "2026-12-12"
+    "title": "RSSB JE भर्ती: 1,909 पदों के लिए आवेदन की अंतिम तिथि 17 दिसंबर 2026",
+    "url": "/jobs/rssb-junior-engineer-recruitment-2026.html",
+    "date": "2026-11-17"
   },
   {
     "id": "ann-002",
-    "title": "हर अपडेट के साथ आधिकारिक वेबसाइट का लिंक दिया जाएगा",
-    "url": "/disclaimer.html",
-    "date": "2026-12-12"
+    "title": "UPSC NDA एवं CDS (I) 2027: आवेदन की अंतिम तिथि 22 दिसंबर 2026",
+    "url": "/jobs/upsc-nda-na-i-2027.html",
+    "date": "2026-12-02"
   },
   {
     "id": "ann-003",
-    "title": "नई श्रेणियाँ data/categories.json से जोड़ी जा सकती हैं",
-    "url": "/sitemap.html",
+    "title": "हर अपडेट के साथ आधिकारिक वेबसाइट का लिंक दिया जाता है",
+    "url": "/disclaimer.html",
     "date": "2026-12-12"
   }
 ]

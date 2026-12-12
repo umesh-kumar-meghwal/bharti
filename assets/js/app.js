@@ -88,6 +88,10 @@
     var base = items.filter(function (i) {
       return (!scope || i.scope === scope) && (!catAttr || catAttr.split(',').indexOf(i.category) !== -1);
     });
+    if (!base.length) {
+      root.innerHTML = '<div class="card p-8 text-center"><p class="font-semibold text-navy">इस सूची में अभी कोई सत्यापित प्रविष्टि नहीं है।</p><p class="text-sm text-slate-600 mt-1">आधिकारिक सूचना मिलते ही यहाँ जोड़ी जाएगी।</p></div>';
+      return;
+    }
     var params = new URLSearchParams(location.search);
     var state = { q: useQuery ? (params.get('q') || '') : '', sort: 'new' };
     filters.forEach(function (f) { state[f] = ''; });
