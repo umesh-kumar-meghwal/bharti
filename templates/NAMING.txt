@@ -1,0 +1,27 @@
+NAAM KE RULES (BHARTI)
+======================
+1) File naam: English, chhote akshar, beech me "-", Hindi/space nahi.
+   Format: vibhag-post-saal.html   (jaise rssb-patwari-recruitment-2026.html)
+   Folder: bharti -> jobs/   | scholarship -> scholarships/   | rajya page -> states/
+   Template me FILE-NAAM ki jagah yahi naam likho.
+
+2) data-cat (sirf inme se):
+   rajasthan-bharti, kendra-sarkar-bharti, police-bharti, railway-bharti, banking-bharti,
+   teacher-bharti, upsc, ssc, army-bharti, state-level, university-admission, scholarship
+
+3) data-state: all-India = all ; baaki ka slug states/ folder ke file naam jaisa
+   (rajasthan, bihar, uttar-pradesh, madhya-pradesh, gujarat, haryana, punjab, delhi, goa ...)
+
+4) Badge: badge-active (सक्रिय) | badge-updated (जल्द समाप्त/आंसर की) | badge-closed (समाप्त) | badge-declared (परिणाम)
+
+5) data-text: title + vibhag + rajya ke shabd, chhote akshar me, space se alag (Hindi + English dono).
+
+NAYI VACANCY KA CHECKLIST
+-------------------------
+[ ] templates/new-vacancy-template.html ko copy karke jobs/<naam>.html banao, text badlo
+[ ] templates/card-snippet.html ka card paste karo: latest-jobs.html, states/<rajya>.html,
+    categories/<category>.html, search.html (aur chaho to index.html)
+[ ] All-India ho to central-jobs.html me bhi; Rajasthan ho to categories/rajasthan-bharti.html me bhi
+[ ] sitemap.xml me ek <url> line
+Admit card / result / answer key: templates/row-snippets.html ke blocks paste karo
+(admit-card.html / results.html / answer-key.html + rajya page + category page + search.html)

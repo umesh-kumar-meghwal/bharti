@@ -18,6 +18,9 @@ python3 -m http.server 8000     # project root से, फिर http://localhos
 - `assets/css/style.css` (पुराना Tailwind CSS), `assets/css/extra.css` (नया plain CSS – नए styles यहीं लिखो)
 - `assets/js/app.js` – सिर्फ़ मेनू + खोज/फ़िल्टर (पेज के अंदर के cards पर), कोई fetch नहीं
 
+## templates/ फ़ोल्डर
+`templates/` में नए page/card के खाली templates और `NAMING.txt` (naam ke rules + checklist) हैं। ये sitemap में नहीं हैं और `noindex` हैं।
+
 ## नई भर्ती कैसे जोड़ें
 1. `jobs/rssb-junior-engineer-recruitment-2026.html` को copy करके नया नाम दो।
 2. उसमें title, विभाग, तारीख़, पद, लिंक बदलो।
