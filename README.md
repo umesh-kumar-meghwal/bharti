@@ -31,5 +31,14 @@ python3 -m http.server 8000     # project root से, फिर http://localhos
 ## ज़रूरी
 - सारी जानकारी 12 दिसंबर 2026 तक सार्वजनिक भर्ती-समाचार साइटों से जुटाई गई है; कई जगह पद संख्या/तारीख़ अलग-अलग साइटों पर अलग मिली (पेज के "ज़रूरी नोट" में लिखा है)। प्रकाशित करने से पहले हर भर्ती आधिकारिक अधिसूचना से मिला लो।
 - जहाँ आधिकारिक लिंक पक्का नहीं था वहाँ लिंक नहीं दिया गया।
-- `admission`, `university`, `scholarships`, `syllabus` पेज अभी ख़ाली हैं (डेटा नहीं मिला)।
+- `admission`, `university`, `syllabus`, `scholarships` पेज अब भरे हुए हैं (14 दिसंबर 2026 अपडेट)।
 - नई Tailwind classes चाहिए तो `npm i && npm run build:css`, या बस `extra.css` में plain CSS लिख दो।
+
+
+## 14 दिसंबर 2026 अपडेट – क्या नया जुड़ा
+- **नई भर्तियाँ (4):** `jobs/up-police-sub-inspector-2026.html`, `jobs/up-police-constable-2026.html`, `jobs/tnpsc-combined-technical-services-ii-2026.html`, `jobs/jkssb-driver-anm-electrician-2026.html` – कार्ड होम, latest-jobs, state-jobs, search, राज्य व श्रेणी पेज में जोड़े गए।
+- **नए पेज:** `board-exams.html` (RBSE + CBSE 2027), `rajasthan-info.html` (राजस्थान परीक्षा कैलेंडर + पोर्टल), `sitemap.html`।
+- **भरे गए पेज:** `university.html` (कोटा, UNIRAJ, RTU, MLSU, MDSU...), `admission.html`, `syllabus.html`, `scholarships.html` (ऊपर पोर्टल गाइड)।
+- **रंग + एनीमेशन:** सब `assets/css/extra.css` (नीचे वाला हिस्सा) और `assets/js/app.js` (नीचे FX वाला हिस्सा) में। `prefers-reduced-motion` वाले यूज़र के लिए एनीमेशन अपने आप बंद हो जाता है।
+- **ऊपर चलती पट्टी (ticker):** हर पेज के शुरू में है। नई ख़बर जोड़नी हो तो किसी भी पेज से `<div class="ticker">` वाला ब्लॉक देखो (सभी पेज में एक जैसा है), उसमें `<a>` जोड़ो – दोनों `.grp` में।
+- **तारीख़ें:** RBSE की संशोधित तारीख़ अभी घोषित नहीं है; घोषित होते ही `board-exams.html` बदलो।

@@ -64,3 +64,34 @@
     $$('[data-listing]').forEach(initListing);
   });
 })();
+
+/* ===== FX: scroll reveal + counters (sirf animation, data par asar nahi) ===== */
+(function () {
+  'use strict';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  document.addEventListener('DOMContentLoaded', function () {
+    // counters
+    $$('[data-count]').forEach(function (el) {
+      var end = parseInt(el.getAttribute('data-count'), 10) || 0, suffix = el.getAttribute('data-suffix') || '';
+      if (reduce) { el.textContent = end + suffix; return; }
+      var t0 = null;
+      function step(ts) { if (!t0) t0 = ts; var p = Math.min((ts - t0) / 1400, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suffix; if (p < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+    if (reduce || !('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('fx');
+    var els = $$('main .card, main section, main h2, main .infocard, main .steps li');
+    var seen = 0;
+    function show(el) { el.classList.add('in'); setTimeout(function () { el.classList.remove('reveal', 'in'); }, 750); } // hover effect wapas chalu
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { show(en.target); io.unobserve(en.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    els.forEach(function (el) {
+      if (el.closest('[data-listing]') && el.hasAttribute('data-item') && seen > 30) return; // lambi list me sirf pehle 30 animate
+      el.classList.add('reveal'); seen++;
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight) show(el); else io.observe(el);
+    });
+  });
+})();

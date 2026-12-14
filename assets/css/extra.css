@@ -5,3 +5,119 @@
 .rowitem{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1rem;padding:1rem}
 .rowmain{flex:1 1 320px;min-width:0}
 .filters{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:1rem 0 .5rem}
+
+/* =====================================================================
+   BHARTI – colourful theme + animations (dec 2026 update)
+   Reduced-motion wale users ke liye animation band ho jaati hai (neeche).
+   ===================================================================== */
+:root{
+  --c-indigo:#4f46e5; --c-violet:#7c3aed; --c-pink:#ec4899; --c-orange:#f97316;
+  --c-amber:#f59e0b; --c-green:#10b981; --c-teal:#0ea5e9; --c-red:#ef4444;
+}
+body{
+  background:
+    radial-gradient(900px 420px at 8% -5%, rgba(124,58,237,.10), transparent 60%),
+    radial-gradient(800px 380px at 100% 0%, rgba(245,158,11,.12), transparent 60%),
+    radial-gradient(900px 500px at 50% 110%, rgba(16,185,129,.08), transparent 60%),
+    #F5F7FB;
+  background-attachment:fixed;
+}
+
+/* ---- ticker (top bar) ---- */
+.ticker{background:linear-gradient(90deg,#f59e0b,#f97316,#ec4899,#f97316,#f59e0b);background-size:300% 100%;animation:tickbg 12s linear infinite;color:#1b1233;font-size:.875rem}
+.ticker .wrap{display:flex;align-items:center;gap:.75rem;max-width:72rem;margin:0 auto;padding:.4rem 1rem}
+.ticker .tag{flex:none;background:#1b1233;color:#fff;font-weight:700;border-radius:999px;padding:.1rem .7rem;font-size:.75rem;letter-spacing:.03em;animation:blink 1.6s ease-in-out infinite}
+.ticker .view{overflow:hidden;white-space:nowrap;flex:1;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ticker .track{display:inline-flex;animation:marquee 45s linear infinite}
+.ticker .grp{display:inline-flex;gap:3rem;padding-right:3rem}
+.ticker .view:hover .track{animation-play-state:paused}
+.ticker a{font-weight:600}.ticker a:hover{text-decoration:underline}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes tickbg{to{background-position:300% 0}}
+@keyframes blink{50%{opacity:.55;transform:scale(.96)}}
+
+/* ---- header + footer ---- */
+header.bg-navy{background:linear-gradient(100deg,#142B4F 0%,#3730a3 55%,#6d28d9 100%);box-shadow:0 6px 24px rgba(55,48,163,.35)}
+header .nav-link{position:relative;overflow:hidden}
+header .nav-link::after{content:"";position:absolute;left:12%;right:12%;bottom:4px;height:2px;background:#fbbf24;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+header .nav-link:hover::after,header .nav-link[aria-current="page"]::after{transform:scaleX(1)}
+footer.bg-navy{background:linear-gradient(135deg,#0f1f3d,#312e81 60%,#581c87)}
+
+/* ---- hero (index) ---- */
+section.bg-navy.rounded-2xl,.hero-x{position:relative;overflow:hidden;background:linear-gradient(120deg,#142B4F,#4338ca,#7c3aed,#db2777,#4338ca,#142B4F);background-size:400% 400%;animation:heroflow 16s ease infinite;box-shadow:0 18px 50px rgba(79,70,229,.35)}
+section.bg-navy.rounded-2xl::before,.hero-x::before{content:"";position:absolute;width:320px;height:320px;right:-80px;top:-100px;border-radius:50%;background:radial-gradient(circle,rgba(251,191,36,.55),transparent 65%);animation:floaty 9s ease-in-out infinite}
+section.bg-navy.rounded-2xl::after,.hero-x::after{content:"";position:absolute;width:260px;height:260px;left:-70px;bottom:-110px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.45),transparent 65%);animation:floaty 11s ease-in-out infinite reverse}
+section.bg-navy.rounded-2xl>*,.hero-x>*{position:relative;z-index:1}
+@keyframes heroflow{50%{background-position:100% 50%}}
+@keyframes floaty{50%{transform:translate(-26px,24px) scale(1.12)}}
+
+/* ---- cards ---- */
+.card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(79,70,229,.18)}
+.card[data-cat]{border-top:3px solid var(--cat,#4f46e5)}
+[data-cat="rajasthan-bharti"]{--cat:#f97316}[data-cat="police-bharti"]{--cat:#2563eb}
+[data-cat="railway-bharti"]{--cat:#dc2626}[data-cat="banking-bharti"]{--cat:#059669}
+[data-cat="teacher-bharti"]{--cat:#7c3aed}[data-cat="upsc"]{--cat:#be185d}
+[data-cat="ssc"]{--cat:#0891b2}[data-cat="army-bharti"]{--cat:#4d7c0f}
+[data-cat="kendra-sarkar-bharti"]{--cat:#4f46e5}[data-cat="state-level"]{--cat:#d97706}
+[data-cat="university-admission"]{--cat:#c026d3}[data-cat="scholarship"]{--cat:#16a34a}
+.card.rowitem[data-cat]{border-top:0;border-left:4px solid var(--cat,#4f46e5)}
+
+/* ---- badges ---- */
+.badge-active{background:linear-gradient(90deg,#d1fae5,#a7f3d0);position:relative;padding-left:1.15rem}
+.badge-active::before{content:"";position:absolute;left:.45rem;top:50%;width:.45rem;height:.45rem;margin-top:-.225rem;border-radius:50%;background:#10b981;animation:ping 1.6s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(16,185,129,.7)}100%{box-shadow:0 0 0 .5rem rgba(16,185,129,0)}}
+.badge-new{background:linear-gradient(90deg,#f43f5e,#f97316);color:#fff;animation:blink 1.4s ease-in-out infinite}
+
+/* ---- buttons ---- */
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:140%}
+.btn-primary{background:linear-gradient(90deg,#2456A6,#6d28d9)}
+.btn-accent{background:linear-gradient(90deg,#f59e0b,#f97316)}
+
+/* ---- quick links + category tiles: har tile ka apna rang ---- */
+.quickgrid>a,.gridcards>a.card{border:0;color:#fff}
+.quickgrid>a span,.gridcards>a.card>span.font-semibold{color:#fff!important}
+.quickgrid>a .text-slate-500,.gridcards>a.card .text-slate-500{color:rgba(255,255,255,.85)!important}
+.quickgrid>a:nth-child(6n+1),.gridcards>a.card:nth-child(6n+1){background:linear-gradient(135deg,#4f46e5,#7c3aed)}
+.quickgrid>a:nth-child(6n+2),.gridcards>a.card:nth-child(6n+2){background:linear-gradient(135deg,#0ea5e9,#2563eb)}
+.quickgrid>a:nth-child(6n+3),.gridcards>a.card:nth-child(6n+3){background:linear-gradient(135deg,#10b981,#059669)}
+.quickgrid>a:nth-child(6n+4),.gridcards>a.card:nth-child(6n+4){background:linear-gradient(135deg,#f59e0b,#ea580c)}
+.quickgrid>a:nth-child(6n+5),.gridcards>a.card:nth-child(6n+5){background:linear-gradient(135deg,#ec4899,#be185d)}
+.quickgrid>a:nth-child(6n+6),.gridcards>a.card:nth-child(6n+6){background:linear-gradient(135deg,#14b8a6,#0f766e)}
+.quickgrid>a:hover,.gridcards>a.card:hover{transform:translateY(-5px) scale(1.03);filter:saturate(1.15)}
+
+/* ---- section titles ---- */
+main h2.text-xl{position:relative;padding-bottom:.35rem}
+main h2.text-xl::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:2.5rem;border-radius:3px;background:linear-gradient(90deg,#f59e0b,#ec4899);transition:width .4s}
+main h2.text-xl:hover::after{width:6rem}
+.info-table th{background:linear-gradient(90deg,#eef2ff,#faf5ff)}
+
+/* ---- scroll reveal ---- */
+.fx .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.fx .reveal.in{opacity:1;transform:none}
+
+/* ---- naye info pages ---- */
+.infogrid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.infocard{padding:1.1rem 1.2rem;border-top:4px solid var(--ic,#4f46e5)}
+.infocard h3{font-size:1.05rem;margin-bottom:.35rem;color:var(--ic,#4f46e5)}
+.infocard p{font-size:.9rem;color:#475569;margin-bottom:.5rem}
+.infocard .links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.pill{display:inline-flex;align-items:center;gap:.3rem;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:600;color:#fff;background:var(--ic,#4f46e5);transition:transform .2s,filter .2s}
+.pill:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.ic-1{--ic:#4f46e5}.ic-2{--ic:#0ea5e9}.ic-3{--ic:#10b981}.ic-4{--ic:#f97316}.ic-5{--ic:#ec4899}.ic-6{--ic:#7c3aed}.ic-7{--ic:#0d9488}.ic-8{--ic:#dc2626}
+.stat-row{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-top:1.25rem}
+.stat{background:rgba(255,255,255,.14);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.25);border-radius:.9rem;padding:.7rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;line-height:1.1;color:#fde68a}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.9)}
+.steps{counter-reset:s;display:grid;gap:.6rem;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding:.6rem .8rem .6rem 3rem;background:#fff;border-radius:.7rem;border:1px solid #e2e8f0}
+.steps li::before{content:counter(s);position:absolute;left:.7rem;top:50%;transform:translateY(-50%);width:1.7rem;height:1.7rem;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#ec4899);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.85rem}
+.warnbox{border-left:4px solid #ef4444;background:#fef2f2;color:#7f1d1d;border-radius:.6rem;padding:.9rem 1rem;margin:1rem 0}
+.okbox{border-left:4px solid #10b981;background:#ecfdf5;color:#064e3b;border-radius:.6rem;padding:.9rem 1rem;margin:1rem 0}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .fx .reveal{opacity:1;transform:none}
+}
