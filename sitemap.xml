@@ -1,16 +1,122 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <url>
-    <loc>https://bharti.webshakti.net.in/</loc>
-  </url>
+  <url><loc>https://bharti.webshakti.net.in/</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/about-us.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/admission.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/admit-card.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/answer-key.html</loc></url>
 
-  <url>
-    <loc>https://bharti.webshakti.net.in/about-us.html</loc>
-  </url>
+  <!-- Categories -->
+  <url><loc>https://bharti.webshakti.net.in/categories/army-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/banking-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/kendra-sarkar-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/police-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/railway-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/rajasthan-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/scholarship.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/ssc.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/state-level.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/teacher-bharti.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/university-admission.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/categories/upsc.html</loc></url>
 
-  <url>
-    <loc>https://bharti.webshakti.net.in/admission.html</loc>
-  </url>
+  <url><loc>https://bharti.webshakti.net.in/central-jobs.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/contact-us.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/disclaimer.html</loc></url>
+
+  <!-- Job Details -->
+  <url><loc>https://bharti.webshakti.net.in/jobs/aiims-bilaspur-faculty-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/assam-rifles-technical-tradesman-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/bank-of-baroda-recruitment-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/barc-oces-dgfs-2027.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/bel-trainee-engineer-officer-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/bhel-supervisor-trainee-2027.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/bpsc-aedo-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/cg-police-fighter-constable-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/csir-igib-technician-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/csir-npl-mts-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/drdo-arde-pune-apprentice-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/ecil-apprentice-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/gujarat-police-lokrakshak-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/hppwd-junior-office-assistant-junior-engineer-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/hurl-executive-non-executive-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/iim-udaipur-faculty-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/indian-coast-guard-assistant-commandant-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/indian-coast-guard-group-c-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/iocl-eastern-region-apprentice-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/iocl-panipat-refinery-apprentice-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/jkssb-junior-engineer-civil-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/kea-assistant-public-prosecutor-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/mppgcl-various-posts-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/nhpc-trainee-engineer-officer-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/nia-recruitment-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/nmdc-apprentice-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/northern-railway-sports-quota-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/nsic-manager-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/oil-india-executive-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/pspcl-lineman-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/punjab-sind-bank-so-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/rbi-grade-a-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/rcf-technician-trainee-fireman-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/rssb-junior-engineer-recruitment-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/tnrd-village-panchayat-secretary-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/uksssc-sub-inspector-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/uksssc-uniformed-constable-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/upsc-cds-i-2027.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/upsc-nda-na-i-2027.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/jobs/wbpsc-livestock-development-assistant-2026.html</loc></url>
+
+  <url><loc>https://bharti.webshakti.net.in/latest-jobs.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/privacy-policy.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/results.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/scholarships.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/scholarships/inspire-she-scholarship-2026.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/search.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/sitemap.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/state-jobs.html</loc></url>
+
+  <!-- States -->
+  <url><loc>https://bharti.webshakti.net.in/states/andaman-nicobar.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/andhra-pradesh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/arunachal-pradesh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/assam.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/bihar.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/chandigarh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/chhattisgarh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/dadra-nagar-haveli-daman-diu.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/delhi.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/goa.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/gujarat.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/haryana.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/himachal-pradesh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/jammu-kashmir.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/jharkhand.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/karnataka.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/kerala.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/ladakh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/lakshadweep.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/madhya-pradesh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/maharashtra.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/manipur.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/meghalaya.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/mizoram.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/nagaland.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/odisha.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/puducherry.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/punjab.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/rajasthan.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/sikkim.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/tamil-nadu.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/telangana.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/tripura.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/uttar-pradesh.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/uttarakhand.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/states/west-bengal.html</loc></url>
+
+  <url><loc>https://bharti.webshakti.net.in/syllabus.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/terms-and-conditions.html</loc></url>
+  <url><loc>https://bharti.webshakti.net.in/university.html</loc></url>
 
 </urlset>
