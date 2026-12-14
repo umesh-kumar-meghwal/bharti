@@ -9,14 +9,15 @@
     "scope": "state",
     "qualification": "hgvniuygb",
     "vacancies": "98765",
-    "status": "Active",
+    "status": "Closed",
     "lastDate": "87-33-33",
     "applicationStart": "8767-3-3",
     "officialUrl": "https://sss.com",
     "applyUrl": "https://bharti-backend-6pawscfyu-web-shakti.vercel.app/admin",
     "notificationUrl": "https://bharti-backend-6pawscfyu-web-shakti.vercel.app/admin",
     "shortDescription": "iuytrfdc",
-    "id": "job-iuyhgf"
+    "id": "job-iuyhgf",
+    "archived": true
   },
   {
     "content": [
