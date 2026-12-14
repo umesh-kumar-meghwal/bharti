@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /search.html
-Disallow: /category.html
 
 Sitemap: https://bharti.webshakti.net.in/sitemap.xml
